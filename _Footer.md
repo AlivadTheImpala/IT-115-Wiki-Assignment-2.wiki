@@ -1,0 +1,1 @@
+This is a footer for the home page
