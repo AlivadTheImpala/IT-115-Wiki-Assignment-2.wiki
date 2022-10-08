@@ -1,1 +1,1 @@
-[Page 1]()
+[Page 1](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Page-One)
