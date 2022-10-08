@@ -11,7 +11,8 @@ What are the pros and cons of each route to get into programming or IT?
 1. BACS, Bachelor of Arts in Computer Science degree, BAS, Bachelor of Applied Science degree, Nicholas
 1. Certificate Program, Pablo 
 
-### **Topics available, pick your topic, and click New page (green button at the top right of this page):**
+### **Topics available,** 
+**pick your topic, and click New page (green button at the top right of this page):**
 * AAS, Associate of Applied Science
 * Code Camp, 
 * Self-Taught
