@@ -21,3 +21,5 @@ However, If you want to be a coder/programmer, some employers want to see colleg
 
 When we talk about certificates, there are 2 types of certificates. Those offered by accredited colleges and universities, and those offered by non-accredited courses. Any course offers a certificate, which is mostly a certificate of attendance. There is also certification offered by accreditation entities, which prove that you have a specific skill.
 
+[Web Development Program](https://it.seattlecentral.edu/programs/web-development/information-technology-web-development-certificate)
+
