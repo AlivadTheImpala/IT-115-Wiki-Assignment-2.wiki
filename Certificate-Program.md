@@ -2,7 +2,7 @@
 ***
 
 
-# Certificate Program
+# Pros and Cons of studying a certificate program
 ### by Pablo Sepulveda
 
 [Home](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki)
