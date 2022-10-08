@@ -8,7 +8,7 @@ Check out the [Table of Contents](https://github.com/AlivadTheImpala/IT-115-Wiki
 ## Our topic: Which Program/Learning Pathway To Choose And Why.
 What are the pros and cons of each route to get into programming or IT?
 
-1. BACS, Bachelor of Arts in Computer Science degree, BAS, Bachelor of Applied Science degree, Nicholas
+1. [Bachelor-of-Applied-Science---Bachelor-of-Science---Computer-Science](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Bachelor-of-Applied-Science---Bachelor-of-Science---Computer-Science) Nicholas
 1. [Certificate-Program](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Certificate-Program), Pablo 
 
 ### **Topics available,** 
