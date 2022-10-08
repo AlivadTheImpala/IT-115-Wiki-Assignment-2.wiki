@@ -8,4 +8,9 @@ Members:
 
 ***
 
+## [Table-Of-Contents](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Table-Of-Contents)
+
+
+***
+
 ![Seattle skyline ](https://github.com/pablospanish9/pablospanish9/blob/main/wiki_images/pexels_seattle%20skyline.jpg)
