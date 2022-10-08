@@ -1,4 +1,4 @@
-[Home  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki) [Table of Contents  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Table-Of-Contents) [Certificate Program  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Certificate-Program) [Page 3  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Page-3) 
+###  [HOME  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki) [TABLE OF CONTENTS  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Table-Of-Contents) [CERTIFICATE PROGRAM  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Certificate-Program) [PAGE 3  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Page-3) 
 
 ![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/pull/1/commits/ce59b8fa937a4ef459e138da8250564690e7286c)
 
