@@ -1,6 +1,6 @@
 ###  [HOME  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki) [TABLE OF CONTENTS  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Table-Of-Contents) [CERTIFICATE PROGRAM  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Certificate-Program) [PAGE 3  |  ](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Page-3) 
 
-![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png)
+
 
 # BACHELOR OF APPLIED SCIENCE
 
@@ -38,6 +38,7 @@ Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachel
 
 -Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
 
+![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png)
 
 
  
