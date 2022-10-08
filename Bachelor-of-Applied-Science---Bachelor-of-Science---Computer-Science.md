@@ -14,19 +14,9 @@ What is a bachelor of applied science according to [Seattle Central](https://sea
 
 -Requires more time and financial commitment as the credit level is higher.
 
-Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachelors-degree):
+### Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachelors-degree):  
 
--Community Health & Education, 
-
--Dental Hygiene, 
-
--Healthcare services Management,
-
--Respiratory Care,
-
--Applied Behavioral Science,
-
--IT program currently unavailable.
+Community Health & Education, Dental Hygiene, Healthcare services Management, Respiratory Care, Applied Behavioral Science, IT program currently unavailable.
 
 
 
@@ -42,7 +32,7 @@ Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachel
 
 -General education requirement is heavier and with emphasis on math up to calculus 1.
 
--Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
+### Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
 
 ![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png)
 
