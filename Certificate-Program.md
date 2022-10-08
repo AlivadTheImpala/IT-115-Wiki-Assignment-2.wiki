@@ -22,5 +22,7 @@ However, If you want to be a coder/programmer, some employers want to see colleg
 
 When we talk about certificates, there are 2 types of certificates. Those offered by accredited colleges and universities, and those offered by non-accredited courses. Any course offers a certificate, which is mostly a certificate of attendance. There is also certification offered by accreditation entities, which prove that you have a specific skill.
 
-[Web Development Program](https://it.seattlecentral.edu/programs/web-development/information-technology-web-development-certificate)
+A certificate program will teach you only the practical skills you need to become a Software developer quickly. The certificate will help get you a job, or real life projects, which is where the real learning will happen. Most people think that they have to learn more than they actually have to, to get a job. People look at college curriculum and think that they need to learn all of that stuff, before gettin paid for programming.
+
+[Web Development Program at Seattle Central College](https://it.seattlecentral.edu/programs/web-development/information-technology-web-development-certificate)
 
