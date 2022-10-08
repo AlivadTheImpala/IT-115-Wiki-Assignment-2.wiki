@@ -36,7 +36,7 @@ Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachel
 
 -General education requirement is heavier and with emphasis on math up to calculus 1.
 
--Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree): 
+-Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
 
 
 
