@@ -5,7 +5,7 @@ Hey curious about which pathway to choose? This is the right place to be.
 
 Check out the [Table of Contents](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Table-Of-Contents) to explore different pathways
 
-## We chose this group topic: Which Program/Learning Pathway To Choose And Why.
+## Our topic: Which Program/Learning Pathway To Choose And Why.
 What are the pros and cons of each route to get into programming or IT?
 
 1. BACS, Bachelor of Arts in Computer Science degree, BAS, Bachelor of Applied Science degree, Nicholas
