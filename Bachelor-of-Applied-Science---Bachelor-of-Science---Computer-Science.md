@@ -14,12 +14,18 @@ What is a bachelor of applied science according to [Seattle Central](https://sea
 
 -Requires more time and financial commitment as the credit level is higher.
 
-Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachelors-degree)
+Current programs at [Seattle Central](https://seattlecentral.edu/programs/bachelors-degree):
+
 -Community Health & Education, 
+
 -Dental Hygiene, 
+
 -Healthcare services Management,
+
 -Respiratory Care,
+
 -Applied Behavioral Science,
+
 -IT program currently unavailable.
 
 
