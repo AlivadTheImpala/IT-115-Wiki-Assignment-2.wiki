@@ -61,7 +61,7 @@ Community Health & Education, Dental Hygiene, Healthcare services Management, Re
 >The BS in Computer Science degree will cover a wide range of critical knowledge and skill-building areas including, the design and usability for software and computing systems, effective team collaboration, information technology leadership and preparation for advanced learning in computing, science, engineering and other professional fields.
 
 ## Program Requirements
-* -Associates in relevant courses can be transferred for general education.
+* -Associates with relevant courses can be transferred for general education and pre-reqs.
 * -Associates with minimum 2.5GPA
 
 ### Coursework
