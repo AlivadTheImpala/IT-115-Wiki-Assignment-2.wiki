@@ -2,7 +2,7 @@
 
 
 
-# BACHELOR OF APPLIED SCIENCE
+# Bachelor of Applied Science
 
 <img src = "https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png" width="800" height="300">
 
@@ -46,7 +46,7 @@ Community Health & Education, Dental Hygiene, Healthcare services Management, Re
 
 
 
-# BACHELOR OF SCIENCE - COMPUTER SCIENCE
+# Bachelor of Science-Computer Science
 
 <img src="https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BS%20Computer%20Science%20Degree%20A%20Closer%20Look.jpg" width="800" height="300">
 
