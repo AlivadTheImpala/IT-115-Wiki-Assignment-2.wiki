@@ -14,8 +14,11 @@ While the exact classes vary from specialization to specialization, all AAS-T de
 * Seattle Centrals' small class sizes allows for plenty of one-on-one instruction, when necessary
 * Students will meet peers that they can study with, ask for help from, and may become professional contacts one day
 * Students will complete homework assignments that can be re-used in a professional portfolio
-## Cons
+### Cons
 * The cost of tuition, books, and software required for attending classes may be a barrier for some students
 * Attending lectures at specific times and completing homework assignments by specific deadlines may be difficult for students who work or have children
 * The school's offices and some classes are located in central Seattle, which may be difficult for some students to get to
-* While useful, an associates degree may not be a strong enough credential for some jobs
+* While useful, an associates degree may not be a strong enough credential for some jobs or companies
+
+## Recommendations
+Overall, the AAS-T degrees are a good fit for students who are located in or around Seattle, do well with structure, and are looking for entry-level jobs in their chosen field. While class schedules may be difficult to manage for students with other responsibilities, those with strong time-management skills will still find success.
