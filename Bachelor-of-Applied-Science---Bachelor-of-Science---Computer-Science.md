@@ -74,6 +74,8 @@ General education requirement is heavier and with emphasis on math up to calculu
 
 ![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png width=500 height 200)
 
+<img src = "https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png" width="500" height="200">
+
 
  
 
