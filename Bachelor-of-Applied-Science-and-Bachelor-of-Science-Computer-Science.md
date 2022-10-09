@@ -44,6 +44,13 @@ BAS programs are a good option for those that already have some university level
 Community Health & Education, Dental Hygiene, Healthcare services Management, Respiratory Care, Applied Behavioral Science, _**IT program currently unavailable**_.
 
 
+***
+
+***
+
+
+***
+
 
 
 # Bachelor of Science-Computer Science
@@ -76,14 +83,3 @@ Community Health & Education, Dental Hygiene, Healthcare services Management, Re
 
 ## Recommendations
 General education requirement is heavier and with emphasis on math up to calculus 1 which may be difficult for those that are already working. Closer to traditional four year degree and more theoretical rather then job focused like the BAS program. 
-
-![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png width=500 height 200)
-
-
-
- 
-
-
-
-
-
