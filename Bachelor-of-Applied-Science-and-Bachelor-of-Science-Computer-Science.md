@@ -67,7 +67,7 @@ Community Health & Education, Dental Hygiene, Healthcare services Management, Re
 ### Coursework
 * -Pre-requisites courses (taken from associates), general education requirement (math, english, science, social sciences, and humanities courses), Core requirements (technical courses).
 
-### Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
+* Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
 
 ## Pros and Cons
 ### Pros
