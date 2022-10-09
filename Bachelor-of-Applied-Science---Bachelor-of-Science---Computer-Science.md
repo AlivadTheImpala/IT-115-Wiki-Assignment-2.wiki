@@ -4,6 +4,8 @@
 
 # BACHELOR OF APPLIED SCIENCE
 
+<img src = "https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png" width="800" height="300">
+
 What is a bachelor of applied science according to [Seattle Central](https://seattlecentral.edu/programs/bachelors-degree)?
 >Seattle Central is accredited by the Northwest Commission on Colleges and Universities to confer four–year Bachelor of Applied Science (B.A.S.) degrees. These “applied” degrees build on associate degrees and _**provide workplace skills in specific career areas**_. Compared to traditional four–year degrees at universities, applied bachelor's degrees incorporate more _**hands–on learning**_ focused on a particular industry. They are designed with strong internship components and _**often offer credit for prior learning and workplace experience**_.
 
@@ -45,6 +47,9 @@ Community Health & Education, Dental Hygiene, Healthcare services Management, Re
 
 
 # BACHELOR OF SCIENCE - COMPUTER SCIENCE
+
+<img src="https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BS%20Computer%20Science%20Degree%20A%20Closer%20Look.jpg" width="800" height="300">
+
 [North Seattle](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree) currently offers a bachelor of science in computer science.  
 >The BS in Computer Science degree will cover a wide range of critical knowledge and skill-building areas including, the design and usability for software and computing systems, effective team collaboration, information technology leadership and preparation for advanced learning in computing, science, engineering and other professional fields.
 
@@ -74,7 +79,6 @@ General education requirement is heavier and with emphasis on math up to calculu
 
 ![BAS Word Cloud](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png width=500 height 200)
 
-<img src = "https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/blob/main/BAS.png" width="500" height="200">
 
 
  
