@@ -3,7 +3,7 @@ Members:
 * [Brandon Davila](https://github.com/AlivadTheImpala)
 * Danna Matthiesen
 * [Eddie Melton](https://github.com/edd-e98)
-* [Nick Vialpando](https://github.com/nvailp)
+* [Nick Vialpando](https://github.com/nvialp)
 * [Pablo Sepulveda](https://github.com/pablospanish9)
 
 ***
