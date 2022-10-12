@@ -4,7 +4,7 @@ Members:
 * Danna Matthiesen
 * [Eddie Melton](https://github.com/edd-e98)
 * [Nick Vialpand](https://github.com/nvailp)
-* Pablo Sepulveda
+* [Pablo Sepulveda](https://github.com/pablospanish9)
 
 ***
 
