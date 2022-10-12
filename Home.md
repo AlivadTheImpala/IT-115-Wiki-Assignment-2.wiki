@@ -10,7 +10,7 @@ What are the pros and cons of each route to get into programming or IT?
 
 1. [Bachelor-of-Applied-Science---Bachelor-of-Science---Computer-Science](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Bachelor-of-Applied-Science---Bachelor-of-Science---Computer-Science) Nicholas
 1. [Certificate-Program](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Certificate-Program), Pablo 
-1. [AAS-T](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Assosciate-of-Applied-Sciences) and Self-Taught, Eddie
+1. [AAS-T](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Assosciate-of-Applied-Sciences) and [Self-Taught](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Self-Taught), Eddie
 
 ### **Topics available,** 
 **pick your topic, and click New page (green button at the top right of this page):**
