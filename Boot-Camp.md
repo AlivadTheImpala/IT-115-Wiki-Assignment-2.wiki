@@ -1,5 +1,6 @@
 # The Bootcamp Route
 
+## Bootcamps to consider
 
 
-Pick your topic and create a new page.
+
