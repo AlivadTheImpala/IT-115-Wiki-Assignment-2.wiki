@@ -13,28 +13,28 @@ What is a bachelor of applied science according to [Seattle Central](https://sea
 
 ### Pre-Requisites
 
-* -Builds on a 2 year associates from current college or transfer. 
+* Builds on a 2 year associates from current college or transfer. 
 
-* -Eligible for entry level math and English courses, and to maintain 2.5 GPA.
+* Eligible for entry level math and English courses, and to maintain 2.5 GPA.
 
 ### Coursework
 
-* -Bachelor's of applied science degrees often have a core curriculum, general education and technical specialty coursework.
+* Bachelor's of applied science degrees often have a core curriculum, general education and technical specialty coursework.
 
 ## Pros and Cons
 ### Pros
-* -Stronger development and continuation of skills needed in computer science.
-* -Stronger resume with a bachelor degree.
-* -More career options with a bachelor degree
-* -Many programs benefit from instructors who work in the field they are teaching.
-* -In person classes benefit from the added in person networking opportunities.
-* -Because of the job focused nature of a BAS, most assignments can be used in professional portfolio.
-* -Access to campus resources such as library and lab equipment.
+* Stronger development and continuation of skills needed in computer science.
+* Stronger resume with a bachelor degree.
+* More career options with a bachelor degree
+* Many programs benefit from instructors who work in the field they are teaching.
+* In person classes benefit from the added in person networking opportunities.
+* Because of the job focused nature of a BAS, most assignments can be used in professional portfolio.
+* Access to campus resources such as library and lab equipment.
 
 ### Cons
-* -Requires more time and financial commitment as the credit level is higher (180 total credits minimum for degree).
-* -May require more time spent in class and navigating campus which can be frustrating.
-* -Larger class sizes might lead to less one on one instruction.
+* Requires more time and financial commitment as the credit level is higher (180 total credits minimum for degree).
+* May require more time spent in class and navigating campus which can be frustrating.
+* Larger class sizes might lead to less one on one instruction.
 
 ## Recommendations
 BAS programs are a good option for those that already have some university level experience behind them and want to continue their academic career and build on what they have already learned with their associates.  The applied science path is a more job focused degree then a traditional bachelor's degree and suited for those already in the working population.
@@ -68,7 +68,7 @@ Community Health & Education, Dental Hygiene, Healthcare services Management, Re
 ### Coursework
 * -Pre-requisites courses (taken from associates), general education requirement (math, english, science, social sciences, and humanities courses), Core requirements (technical courses).
 
-* Curriculum at North Seattle found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
+* Curriculum at North Seattle can be found [here](https://northseattle.edu/programs/computer-science-bs/computer-science-bachelor-science-degree/curriculum): 
 
 ## Pros and Cons
 ### Pros
