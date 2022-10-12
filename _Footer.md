@@ -3,7 +3,7 @@ Members:
 * [Brandon Davila](https://github.com/AlivadTheImpala)
 * Danna Matthiesen
 * [Eddie Melton](https://github.com/edd-e98)
-* [Nick Vialpand](https://github.com/AlivadTheImpala/IT-115-Wiki-Assignment-2/wiki/Bachelor-of-Applied-Science---Bachelor-of-Science---Computer-Science)
+* [Nick Vialpand](https://github.com/nvailp)
 * Pablo Sepulveda
 
 ***
