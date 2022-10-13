@@ -1,10 +1,10 @@
 ### This is the Footer for Group 5 Wiki page, for Assignment 2, IT 115, Seattle Central College, Fall 2022
 Members: 
 * [Brandon Davila](https://github.com/AlivadTheImpala)
-* Danna Matthiesen
 * [Eddie Melton](https://github.com/edd-e98)
 * [Nick Vialpando](https://github.com/nvialp)
 * [Pablo Sepulveda](https://github.com/pablospanish9)
+* Danna Matthiesen
 
 ***
 
