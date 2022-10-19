@@ -1,6 +1,6 @@
 ### This wiki was made in collaboration by students at Seattle Central College 2022: 
 * [Brandon Davila](https://github.com/AlivadTheImpala)
-* [Eddie Melton](https://github.com/edd-e98)
+* [Eddie Melton](https://github.com/edd-e98) 
 * [Nick Vialpando](https://github.com/nvialp)
 * [Pablo Sepulveda](https://github.com/pablospanish9)
 * Danna Matthiesen
